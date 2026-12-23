@@ -5,7 +5,6 @@
 
 ② 🏠 Create Buildings（建物をつくる）
 🪵 Stick（棒）	🏠 家（House）
-
 🌱 Iron Hoe（鉄のクワ）	🌷 お花畑（Flower Garden）
 🔱 Iron Spear（鉄のやり）	⛲ 噴水（Fountain）
 ⚔️ Diamond Sword（ダイヤモンドの剣）	🐴 ウマの牧場（Horse Farm）
@@ -18,3 +17,30 @@
 🏹 Arrow（やじるし）	🧟 モンスターを出す（Spawn Monsters）
 💎 Diamond（ダイヤモンド）	⛄ アイアンゴーレムを出す（Spawn Iron Golem）
 🪓 Iron Axe（鉄のオノ）	💣 TNTタワー（TNT Tower）
+
+
+/execute as @a[r=1] at @p run tp 1000 100 1000
+/camera @p set minecraft:free pos ~10 ~10 ~ facing @p
+
+/clear @a
+
+
+① 🧹 Make Space（場所をつくる）
+/give @a iron_shovel
+/give @a apple
+
+② 🏠 Create Buildings（建物をつくる）
+/give @a stick
+/give @a iron_hoe
+/give @a iron_spear
+/give @a diamond_sword
+/give @a iron_sword
+/give @a fishing_rod
+/give @a trident
+
+③ 🧟 Zombie Battle（ゾンビバトル）
+/give @a feather
+/give @a arrow
+/give @a diamond
+/give @a iron_axe
+
